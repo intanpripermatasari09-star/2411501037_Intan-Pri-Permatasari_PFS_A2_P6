@@ -1,0 +1,142 @@
+/* Palet Earth Tone Kustom */
+:root {
+    --earth-background: #E8E5D3;
+    --earth-card: #FAF9F6;
+    --earth-text: #4F4A45;
+    --earth-border: #D3C4A5;
+
+    /* Priority Colors (Earth Tone) */
+    --prio-high: #A0522D;
+    --prio-medium: #F4A460;
+    --prio-low: #3CB371;
+
+    /* Status Colors (Earthy Green/Olive) */
+    --status-main: #6B8E23;
+}
+
+/* Styling Utama */
+body {
+    background-color: var(--earth-background);
+    color: var(--earth-text);
+}
+
+.container {
+    max-width: 800px;
+}
+
+.card {
+    border: 1px solid var(--earth-border);
+    background-color: var(--earth-card);
+    color: var(--earth-text);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Penyesuaian tampilan Task List Item */
+.list-group-item {
+    background-color: var(--earth-card);
+    border-color: var(--earth-border);
+}
+
+/* Header Task List */
+.list-group-item.bg-dark {
+    background-color: var(--earth-text) !important;
+    color: var(--earth-card) !important;
+    border-color: var(--earth-text) !important;
+}
+
+/* --- Styling Priority Text --- */
+.priority-text-High {
+    color: var(--prio-high) !important;
+    font-weight: bold;
+}
+
+.priority-text-Medium {
+    color: var(--prio-medium) !important;
+    font-weight: bold;
+}
+
+.priority-text-Low {
+    color: var(--prio-low) !important;
+    font-weight: bold;
+}
+
+/* --- Styling Status Indicator --- */
+.status-indicator {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid;
+    display: inline-block;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+/* To Do: Lingkaran Kosong */
+.status-todo {
+    border-color: var(--status-main);
+}
+
+/* In Progress: Lingkaran berputar */
+.status-in-progress {
+    border-color: var(--status-main);
+    border-top-color: transparent;
+    animation: spin 1s linear infinite;
+}
+
+/* Done: Lingkaran Terisi */
+.status-done {
+    border-color: var(--prio-low);
+    background-color: var(--prio-low);
+}
+
+/* Animasi Spin */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Tombol Edit (btn-outline-info) */
+.btn-outline-info {
+    color: var(--status-main);
+    border-color: var(--status-main);
+}
+
+.btn-outline-info:hover {
+    background-color: var(--status-main);
+    color: var(--earth-card);
+}
+
+/* Tombol Delete (btn-outline-danger) */
+.btn-outline-danger {
+    color: var(--prio-high);
+    border-color: var(--prio-high);
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--prio-high);
+    color: var(--earth-card);
+}
+
+/* Badge Status (btn-secondary) */
+.badge.bg-secondary {
+    background-color: var(--earth-border) !important;
+    color: var(--earth-text) !important;
+}
+
+/* Tombol Mode Edit (Save/Cancel) */
+.btn-success {
+    background-color: var(--prio-low) !important;
+    border-color: var(--prio-low) !important;
+    color: var(--earth-card) !important;
+}
+
+.btn-secondary {
+    background-color: var(--earth-text) !important;
+    border-color: var(--earth-text) !important;
+    color: var(--earth-card) !important;
+}
